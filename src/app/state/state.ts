@@ -1,4 +1,4 @@
-import { Component, resource } from '@angular/core';
+import { Component, resource, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { httpResource } from '@angular/common/http';
 import { RouterLink } from '@angular/router';
@@ -12,6 +12,7 @@ interface CoolThing {
 @Component({
   selector: 'app-state',
   imports: [RouterLink],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <h3>State Demo - a list of cool things</h3>
 

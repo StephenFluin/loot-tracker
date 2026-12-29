@@ -55,6 +55,14 @@
             "outputMode": "server",
             "ssr": {
               "entry": "src/server.ts"
+            },
+            "security": {
+              "allowedHosts": [
+                "devfestmn.fluin.io",
+                "ngconf.fluin.io",
+                "loot-tracker--loot-tracker-e3dc1.us-central1.hosted.app",
+                "localhost"
+              ]
             }
           },
           "configurations": {

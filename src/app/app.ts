@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
@@ -18,6 +18,7 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 
     <router-outlet />
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: [],
 })
 export class App {

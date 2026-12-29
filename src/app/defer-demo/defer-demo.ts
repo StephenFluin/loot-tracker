@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Deferred } from '../deferred/deferred';
 
 @Component({
@@ -17,6 +17,7 @@ import { Deferred } from '../deferred/deferred';
     <app-deferred />
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export class DeferDemo {}

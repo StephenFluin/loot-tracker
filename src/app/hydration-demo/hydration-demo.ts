@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Hydrated } from '../hydrated/hydrated';
 import { Unhydrated } from '../unhydrated/unhydrated';
 
@@ -10,6 +10,7 @@ import { Unhydrated } from '../unhydrated/unhydrated';
     <app-hydrated />
     <app-unhydrated />
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export class HydrationDemo {}

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-unhydrated',
@@ -7,6 +7,7 @@ import { Component } from '@angular/core';
     <h3>Unhydrated Component</h3>
     <p>{{ description }}</p>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export class Unhydrated {
